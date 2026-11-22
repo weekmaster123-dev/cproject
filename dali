@@ -1,0 +1,13 @@
+===== DNA ANALYSIS REPORT =====
+
+Length         : 16 bases
+Number of A    : 5
+Number of C    : 4
+Number of G    : 4
+Number of T    : 3
+GC content     : 50.00 %
+
+DNA            : ATCGAACGTTCCGGAA
+Reverse compl. : TTCCGGAACGTTCGAT
+RNA            : AUCGAACGUUCCGGAA
+Protein        : no start codon (ATG) found

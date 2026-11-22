@@ -1,0 +1,7 @@
+{
+  "builds": {
+    "programm.exe": "[[\"gcc\",[\"-g\",\"-Wall\",\"-Wextra\",\"-x\",\"c\",\"dna_analyzer_simple.c\",\"-o\",\"c:\\\\Users\\\\chahi\\\\Desktop\\\\c project\\\\output\\\\programm.exe\"]]]",
+    "dna_analyzer_simple.exe": "[[\"gcc\",[\"-g\",\"-Wall\",\"-Wextra\",\"-x\",\"c\",\"dna_analyzer_simple.c\",\"-o\",\"c:\\\\Users\\\\chahi\\\\Desktop\\\\c project\\\\output\\\\dna_analyzer_simple.exe\"]]]"
+  },
+  "hinweis": "Von der Extension \"Phoenix C/C++ Compiler\" angelegt. Dieser Ordner darf geloescht werden."
+}
